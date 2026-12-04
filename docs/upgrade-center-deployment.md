@@ -6,7 +6,7 @@ The **Upgrade Center** is an optional feature that enables in-application upgrad
 
 ## Integration Mode Compatibility
 
-`IdpIntegrated` mode is supported from Bold Reports **15.1.10** onward. Customers running versions earlier than 15.1.10 must use `Standalone` mode to upgrade.
+`IdpIntegrated` mode is supported from Bold Reports **16.1.12** onward. Customers running versions earlier than 16.1.12 must use `Standalone` mode to upgrade.
 
 Choose the mode based on the currently installed version, not the target upgrade version. For earlier versions, follow the Standalone Mode instructions below and open `/upgrade-center` directly; older versions may not provide the **Check for Upgrades** option.
 
