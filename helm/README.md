@@ -12,6 +12,7 @@ This chart installs [Bold Reports](https://www.boldreports.com/) on Kubernetes. 
 
 > **Note:** Note the [Ingress IP address](docs/pre-requisites.md#get-ingress-ip) to use it while crafting values.yaml when installing Bold Reports with helm chart.
 
+
 ## Get Repo Info
 
 1. Add the Bold Reports helm repository
