@@ -68,8 +68,8 @@ image:
   idRepo: syncfusion
   reportsRepo: syncfusion
   # Overrides the image tag whose default is the chart appVersion.
-  idTag: 15.1.10
-  reportsTag: 15.1.10
+  idTag: 16.1.12
+  reportsTag: 16.1.12
   pullPolicy: IfNotPresent
 imagePullSecrets: []
 
@@ -167,6 +167,12 @@ instanceConfig:
     cpuResourceRequests: 250m
     memoryResourceRequests: 750Mi
   - app: reports-mcp
+    replicaCount: 1
+    minReplicas: 1
+    maxReplicas: 20
+    cpuResourceRequests: 250m
+    memoryResourceRequests: 750Mi
+  - app: reports-export
     replicaCount: 1
     minReplicas: 1
     maxReplicas: 20
