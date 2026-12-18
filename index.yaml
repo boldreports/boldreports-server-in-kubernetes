@@ -357,4 +357,18 @@ entries:
     urls:
     - https://boldreports.github.io/boldreports-server-in-kubernetes/kc951-9.1.23.tgz
     version: 9.1.23
+  - apiVersion: v2
+    appVersion: 15.1.11
+    created: "2024-11-04T17:26:20.3843848+05:30"
+    description: Make bolder business decisions with complete reporting solutions
+      and unleash the power of your data with paginated, printable reports and make
+      intelligent decisions.
+    digest: EC7BC82D8297EBE4DF3F2E581C58C01CA74DAB0EA136F4635FF37BE919553230
+    home: https://www.boldreports.com/
+    icon: https://on-premise-demo.boldreports.com/reporting/images/application/boldreports/main_logo.svg
+    name: kc951
+    type: application
+    urls:
+    - https://boldreports.github.io/boldreports-server-in-kubernetes/kc951-15.1.11.tgz
+    version: 15.1.11
 generated: "2024-02-21T12:20:20.3833077+05:30"
