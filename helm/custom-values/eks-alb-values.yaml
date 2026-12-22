@@ -44,14 +44,14 @@ image:
   idRepo: syncfusion
   reportsRepo: syncfusion
   # Overrides the image tag whose default is the chart appVersion.
-  idTag: 16.1.12
-  reportsTag: 16.1.12
+  idTag: 16.1.14
+  reportsTag: 16.1.14
   pullPolicy: IfNotPresent
 imagePullSecrets: []
 
 versions:
   idp: "5.1.1"
-  reports: "16.1.12"
+  reports: "16.1.14"
 
 loadBalancer:
   type: alb
