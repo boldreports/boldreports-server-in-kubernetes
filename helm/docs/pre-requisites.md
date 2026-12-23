@@ -6,6 +6,7 @@
 * [Amazon Elastic Kubernetes Service (EKS)](#eks-file-storage)
 * [Google Kubernetes Engine (GKE)](#gke-file-storage)
 * [Alibaba Cloud Kubernetes (ACK)](#ack-file-storage)
+* [Oracle Kubernetes Engine (OKE)](#oke-file-storage)
 
 ### AKS File Storage
 
@@ -62,12 +63,19 @@ For encoding the values to base64 please run the following command in powershell
    ![NAS-Mount-Target](images/ack-file-system.png)
 
 
+### OKE File Storage
+
+1. Follow the documentation at [Creating a File System](https://docs.oracle.com/en-us/iaas/Content/File/Tasks/creatingfilesystems.htm) to create a file system and a mount target in Oracle Cloud Infrastructure.
+
+2. Note the **File system OCID**, the **Mount target IP address** and the **Export path**. The volume handle is `<FileSystemOCID>:<MountTargetIP>:<path>`.
+
 ## Create and connect a cluster
 
 * [Azure Kubernetes Service (AKS)](#aks-cluster)
 * [Amazon Elastic Kubernetes Service (EKS)](#eks-cluster)
 * [Google Kubernetes Engine (GKE)](#gke-cluster)
 * [Alibaba Cloud Kubernetes (ACK)](#ack-cluster)
+* [Oracle Kubernetes Engine (OKE)](#oke-cluster)
 
 ### AKS Cluster
 
@@ -104,6 +112,12 @@ For encoding the values to base64 please run the following command in powershell
 2. Refer to the instructions provided at the below link to connect to your Alibaba ACK cluster using kubectl.
    https://www.alibabacloud.com/help/en/container-service-for-kubernetes/latest/connect-to-ack-clusters-by-using-kubectl
  
+### OKE Cluster
+
+1. Follow the documentation at [Creating a Cluster](https://docs.oracle.com/en-us/iaas/Content/ContEng/Tasks/create-cluster.htm) to create an OKE cluster for deploying Bold Reports.
+
+2. Follow [Setting Up Cluster Access](https://docs.oracle.com/en-us/iaas/Content/ContEng/Tasks/contengdownloadkubeconfigfile.htm) to connect to your OKE cluster using kubectl.
+
 ## Load Balancing
 
 Currently we have provided support for `Nginx`, `Istio`, `Kong` and `Traefik` as Load Balancers in Bold Reports. By default Nginx is used as reverse proxy for Bold Reports.
@@ -157,6 +171,14 @@ If you need to configure Bold Reports with Ingress, [Install Nginx ingress contr
     <tr>
       <td>
        ACK Cluster
+      </td>
+      <td>
+       kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.2.0/deploy/static/provider/cloud/deploy.yaml
+      </td>
+    </tr>
+    <tr>
+      <td>
+       OKE Cluster
       </td>
       <td>
        kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v1.2.0/deploy/static/provider/cloud/deploy.yaml
