@@ -40,6 +40,7 @@ For Helm chart, you'll need to craft a `values.yaml`.
 * For `AKS` please download the values.yaml file [here](https://raw.githubusercontent.com/boldreports/bold-reports-kubernetes/master/helm/custom-values/aks-values.yaml).
 * For `GKE` please download the values.yaml file [here](https://raw.githubusercontent.com/boldreports/bold-reports-kubernetes/master/helm/custom-values/gke-values.yaml).
 * For `ACK` please download the values.yaml file [here](https://raw.githubusercontent.com/boldreports/bold-reports-kubernetes/master/helm/custom-values/ack-values.yaml)
+* For `OKE` please download the values.yaml file [here](https://raw.githubusercontent.com/boldreports/bold-reports-kubernetes/master/helm/custom-values/oke-values.yaml).
 
 <br/>
 
@@ -164,6 +165,8 @@ For Helm chart, you'll need to craft a `values.yaml`.
 The following environment variables are optional. If not provided, Bold Reports will use the default configured values.
 
 ### OCI Storage Configuration
+
+OCI Object Storage is the recommended storage for OKE deployments, instead of an OCI file system or block volume.
 
 To use OCI storage, set `ociStorage.enabled: true`.
 

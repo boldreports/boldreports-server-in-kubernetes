@@ -56,6 +56,27 @@ persistentVolume:
       # Azure subscription ID that contains the storage account
       subscriptionId: ''
       
+  oke:
+    # Use only one type of volume at a time: a filesystem volume or a block volume.
+    # For filesystem volumes, specify the volume handle as <FileSystemOCID>:<MountTargetIP>:<path>
+    volumeHandle: ''
+    # Defaults to 'Filesystem'.
+    volumeMode: ''
+    blockVolume:
+      # Set to true only when using block volumes.
+      blockVolumeEnable: false
+      # Storage class for the block volume (default 'boldreports-storageclass' when created by the chart).
+      blockVolumeStorageClass: ''
+      # Set to true if the storage class already exists.
+      storageClassExists: false
+      # 'Retain' or 'Delete'.
+      blockVolumeReclimPolicy: ''
+      # Minimum capacity for block volumes is 50Gi.
+      blockVolumeCapacity: ''
+      # Only 'ReadWriteOnce' is supported by OCI block volumes.
+      blockVolumeAccessModes: ''
+      # Name of an existing Available persistent volume; leave blank to let OKE provision one.
+      blockVolumeName: ''
   onpremise:
     hostPath: ''
 

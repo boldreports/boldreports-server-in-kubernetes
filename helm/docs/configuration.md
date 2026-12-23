@@ -298,6 +298,53 @@ persistentVolume:
 </table>
 <br/>
 
+6. OKE
+
+> **Recommended:** Use **OCI Object Storage** (`ociStorage.enabled: true`) instead of a file system on OKE. No `persistentVolume.oke` settings are needed in that case. Use the file system below only if you do not use OCI Object Storage.
+
+````console
+clusterProvider: oke
+
+persistentVolume:
+  oke:
+    # Mention your filesystem volume handle in the format of <FileSystemOCID>:<MountTargetIP>:<path>
+    volumeHandle: '<FileSystemOCID>:<MountTargetIP>:<path>'
+````
+
+<br/>
+<table>
+    <tr>
+      <td>
+       <b>Name</b>
+      </td>
+      <td>
+       <b>Description</b>
+      </td>
+    </tr>
+    <tr>
+      <td>
+       clusterProvider
+      </td>
+      <td>
+       The type of kubernetes cluster provider you are using. In this case the clusterProvider value is <i>oke</i>
+      </td>
+    </tr>
+    <tr>
+      <td>
+       persistentVolume.oke.volumeHandle
+      </td>
+      <td>
+       The <i>Volume Handle</i> of your Oracle file system. </br> where: </br></br>
+        FileSystemOCID - is the OCID of the file system defined in the File Storage service.</br></br>
+        MountTargetIP - is the IP address assigned to the mount target.</br></br>
+        path - is the mount path to the file system relative to the mount target IP address, starting with a slash.
+        </br>
+        For example: ocid1.filesystem.oc1.iad.aaaa______j2xw:10.0.0.6:/FileSystem1
+      </td>
+    </tr>
+</table>
+<br/>
+
 ## Load Balancing
 
 ### Ingress-Nginx
