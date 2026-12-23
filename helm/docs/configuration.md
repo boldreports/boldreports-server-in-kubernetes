@@ -300,6 +300,8 @@ persistentVolume:
 
 6. OKE
 
+> **Recommended:** Use **OCI Object Storage** (`ociStorage.enabled: true`) instead of a file system on OKE. No `persistentVolume.oke` settings are needed in that case. Use the file system below only if you do not use OCI Object Storage.
+
 ````console
 clusterProvider: oke
 

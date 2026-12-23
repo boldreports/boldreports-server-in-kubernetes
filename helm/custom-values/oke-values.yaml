@@ -7,6 +7,8 @@ optionalLibs: 'postgresql,snowflake,mysql,oracle,googlebigquery,mongodb'
 clusterProvider: 'oke'
 
 persistentVolume:
+  # Note: OCI Object Storage (see ociStorage below) is recommended for OKE. Configure the oke
+  # file system or block volume here only if you do not use OCI Object Storage.
   # persistent volumes were global resources. 
   # so if you already have Bold Reports installed in your cluster, then the previous persistent volume name will conflict with current installation.
   # Change this name to avoid conflicts with previous Bold Reports persistent volumes.
@@ -52,7 +54,8 @@ persistentVolume:
   #If 'useExistingClaim' is true, you must also provide the 'claimName' of the existing PVC.
   claimName: ''
 
-# For OCI configuration, set enabled as true.
+# Recommended for OKE: set enabled to true to store application data in OCI Object Storage.
+# When it is enabled, no file system or block volume (persistentVolume.oke) is needed.
 ociStorage:
   # Enable OCI storage backend (required: set to true to use OCI)
   enabled: false

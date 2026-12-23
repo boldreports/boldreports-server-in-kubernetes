@@ -166,6 +166,8 @@ The following environment variables are optional. If not provided, Bold Reports 
 
 ### OCI Storage Configuration
 
+OCI Object Storage is the recommended storage for OKE deployments, instead of an OCI file system or block volume.
+
 To use OCI storage, set `ociStorage.enabled: true`.
 
 <table>

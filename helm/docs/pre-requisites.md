@@ -65,6 +65,8 @@ For encoding the values to base64 please run the following command in powershell
 
 ### OKE File Storage
 
+> **Recommended:** On OKE, use **OCI Object Storage** instead of a file system. Create an OCI bucket and a customer secret key, then set `ociStorage` in your values file. Follow the steps below only if you do not use OCI Object Storage.
+
 1. Follow the documentation at [Creating a File System](https://docs.oracle.com/en-us/iaas/Content/File/Tasks/creatingfilesystems.htm) to create a file system and a mount target in Oracle Cloud Infrastructure.
 
 2. Note the **File system OCID**, the **Mount target IP address** and the **Export path**. The volume handle is `<FileSystemOCID>:<MountTargetIP>:<path>`.
